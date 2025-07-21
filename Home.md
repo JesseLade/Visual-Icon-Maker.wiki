@@ -95,18 +95,19 @@ Toggle AI Area | A (placeholder)
 # or just read
 save it in a directory e.g. ~/project then do  ```sh
 
-```
+
 
 cd "Visual Icon Maker.app"
 
 then do
 
-```sh
+
 
 ./Contents/MacOS/*
 
-```
 
+
+```
 or just do ```sh
 
 open "Visual Icon Maker.app"
