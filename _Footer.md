@@ -9,5 +9,7 @@
          style="height:1em; vertical-align:middle; margin-right:5px;">
     Geometry Dash: <strong>happydemijess</strong> (add me in-game!)
   </p>
+  <p>
+    x: <strong>Jesselade</strong> <a href="https://x.com/jesselade">Me</a>
   <p>© 2025 Demi • Icons, code, and creativity are yours to build upon 🚀</p>
 </footer>
