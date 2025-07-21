@@ -3,6 +3,9 @@
   <p>🎨 <strong>Raylib Icon Maker PRO MAX</strong> was made with 💖 by <strong>Coding Master Demi</strong></p>
   <p>📁 <a href="https://github.com/JesseLade/Visual-Icon-Maker" target="_blank">View on GitHub</a> • 🌐 <a href="https://jesselade.itch.io/icon-maker" target="_blank">Play or Download on Itch.io</a></p>
   <p>🛠 Powered by <a href="https://www.raylib.com/" target="_blank">Raylib</a> + C++ • ☕ Feel free to fork, contribute, or remix!</p>
-  <p>🎮 Geometry Dash: •happydemijess|•
+  <p>
+    <img src="https://upload.wikimedia.org/wikipedia/en/3/33/Geometry_Dash_Logo.PNG" alt="Geometry Dash Icon" style="height:1em; vertical-align:middle; margin-right:5px;">
+    Geometry Dash: <strong>happydemijess</strong> (add me in-game!)
+  </p>
   <p>© 2025 Demi • Icons, code, and creativity are yours to build upon 🚀</p>
 </footer>
