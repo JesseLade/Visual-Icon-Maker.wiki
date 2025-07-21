@@ -121,7 +121,7 @@ Made using <a href="https://www.raylib.com/">Raylib</a> – enjoy coding!</p>
 <hr>
 <p>Let me know if you want:</p>
 <li>
-<p>A <strong>web version</strong> (Emscripten setup)</p>
+<p>A <strong>web version</strong></p>
 </li>
 <li>
 
