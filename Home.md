@@ -92,6 +92,54 @@ Toggle AI Area | A (placeholder)
 <ul>
 <blockquote>
 <p>Download Instructions at, <a href="https://jesselade.itch.io/icon-maker">Here.</a> </p>
+# or just read
+save it in a directory e.g. ~/project then do  ```sh
+
+```
+
+cd "Visual Icon Maker.app"
+
+then do
+
+```sh
+
+./Contents/MacOS/*
+
+```
+
+or just do ```sh
+
+open "Visual Icon Maker.app"
+
+```
+
+or just double click Visual Icon Maker
+
+thats it! for mac
+
+but for windows:
+
+unzip the zip file (make sure it is the only zip file in your projet structure for the short verision)
+
+short:
+
+unzip *.zip
+
+long
+
+unzip "Visual Icon Maker.zip"
+
+thats it!
+
+MAC AND WINDOWS ONLY FOR NOW LINUX AND IOS(AND MAYBE EVEN BROWSER)  COMING OUT SOON
+
+IOS IS OUT!
+
+just download the apk and then click on it
+
+thats it for android!
+
+If you have any errors tell me on geometry dash my gd username is happydemijess 
 </blockquote>
 <hr>
 <h2>📸 Screenshots</h2>
