@@ -91,7 +91,8 @@ Toggle AI Area | A (placeholder)
 <h2>🛠️ Build Instructions</h2>
 <ul>
 <blockquote>
-<p>Download Instructions at, <a href="https://jesselade.itch.io/icon-maker">Here.></a> </p>
+<p>Download Instructions at, <a href="https://jesselade.itch.io/icon-maker">Here.</a> </p>
+</blockquote>
 <hr>
 <h2>📸 Screenshots</h2>
 <blockquote>
