@@ -11,9 +11,8 @@
   </p>
   <p>
     <img src="https://img.icons8.com/color/48/roblox.png"
-     alt="Roblox Logo"
-     style="height:1em; vertical-align:middle; margin-right:5px;">
-
+         alt="Roblox Logo"
+         style="height:1em; vertical-align:middle; margin-right:5px;">
     Roblox: <strong>random_user123456745</strong> (🍕 pizza top outfit!) <a href="https://www.roblox.com/users/8761173422/profile">Here</a>
   </p>
   <p>x: <strong>Jesselade</strong> <a href="https://x.com/jesselade" target="_blank">Me</a></p>
