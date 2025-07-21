@@ -11,5 +11,5 @@
   </p>
   <p>x: <strong>Jesselade</strong> <a href="https://x.com/jesselade" target="_blank">Me</a></p>
   <p style="color:#c00; font-weight:bold;">⚠️ Android APK may crash on some devices — it's experimental. Tell me any errors on Geometry Dash!</p>
-  <p>&copy 2025 Demi • Icons, code, and creativity are yours to build upon 🚀</p>
+  <p>&copy; 2025 Demi • Icons, code, and creativity are yours to build upon 🚀</p>
 </footer>
